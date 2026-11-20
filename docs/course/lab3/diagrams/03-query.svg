@@ -1,118 +1,118 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2700" height="3140" viewBox="0 0 2700 3140">
-<rect width="100%" height="100%" fill="white"/>
-<defs><marker id="arrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5 L0 10 Z" fill="#111"/></marker></defs>
-<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#111" stroke-width="3.5"><circle cx="110" cy="48" r="18" /><path d="M110 66 V123 M75 91 H145 M110 123 L78 163 M110 123 L142 163" /></g>
-<text xmlns="http://www.w3.org/2000/svg" x="110" y="203" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">Пользователь</text>
-<text xmlns="http://www.w3.org/2000/svg" x="440" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">V</text>
-<text xmlns="http://www.w3.org/2000/svg" x="440" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">View</text>
-<text xmlns="http://www.w3.org/2000/svg" x="815" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">C</text>
-<text xmlns="http://www.w3.org/2000/svg" x="815" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">Controller</text>
-<text xmlns="http://www.w3.org/2000/svg" x="2140.0" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">M</text>
-<text xmlns="http://www.w3.org/2000/svg" x="2140.0" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">Model</text>
-<path xmlns="http://www.w3.org/2000/svg" d="M250 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
-<path xmlns="http://www.w3.org/2000/svg" d="M630 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
-<path xmlns="http://www.w3.org/2000/svg" d="M1600 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
-<path xmlns="http://www.w3.org/2000/svg" d="M2680 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
-<rect x="665" y="245" width="300" height="210" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect width="100%" height="100%" fill="white" />
+<defs><marker id="arrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5 L0 10 Z" fill="#111" /></marker></defs>
+<g fill="none" stroke="#111" stroke-width="3.5"><circle cx="110" cy="48" r="18" /><path d="M110 66 V123 M75 91 H145 M110 123 L78 163 M110 123 L142 163" /></g>
+<text x="110" y="203" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">Пользователь</text>
+<text x="440" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">V</text>
+<text x="440" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">View</text>
+<text x="815" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">C</text>
+<text x="815" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">Controller</text>
+<text x="2140.0" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">M</text>
+<text x="2140.0" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">Model</text>
+<path d="M250 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M630 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1600 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M2680 210 V3110" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<rect x="665" y="245" width="300" height="210" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="815.0" y="358.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">query_handler (GET)</text>
-<path d="M110 285 H665" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M110 285 H665" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="385" y="231" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">выбрать запрос</text>
 <text x="1255" y="275" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Передача управления</text>
 <text x="1255" y="305" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">декоратору group_required</text>
-<path d="M965 325 H1545" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M965 325 H1545" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="1255" y="360" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Управление к декоратору вернулось</text>
 <text x="1255" y="390" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">доступ разрешён</text>
-<path d="M1545 412 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
-<rect x="280" y="535" width="320" height="78" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<path d="M1545 412 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<rect x="280" y="535" width="320" height="78" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="582.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">suppliers.html</text>
-<path d="M815 455 V574.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M280 574.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M815 455 V574.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M280 574.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="133" y="651" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">форма запроса</text>
-<rect x="665" y="745" width="300" height="800" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="665" y="745" width="300" height="800" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="815" y="790" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">query_handler (POST)</text>
-<path d="M110 835 H665" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M110 835 H665" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="385" y="781" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">город</text>
 <text x="1255" y="810" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Передача управления</text>
 <text x="1255" y="840" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">декоратору group_required</text>
-<path d="M965 860 H1545" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M965 860 H1545" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="1255" y="895" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Управление к декоратору вернулось</text>
 <text x="1255" y="925" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">доступ разрешён</text>
-<path d="M1545 947 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
-<rect x="1690" y="1025" width="250" height="490" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<path d="M1545 947 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<rect x="1690" y="1025" width="250" height="490" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="1815" y="1070" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">model_route</text>
-<path d="M965 1070 H1690" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M965 1070 H1690" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="1327.5" y="1025" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">provider, город</text>
-<rect x="2130" y="1130" width="240" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="2130" y="1130" width="240" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="2250.0" y="1176.84" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#111">SQLProvider</text>
 <text x="2250.0" y="1210.84" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#111">get()</text>
-<path d="M1940 1170 H2130" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1940 1170 H2130" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="2035" y="1140" font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#111">suppliers.sql</text>
-<path d="M2130 1220 H1940" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
-<text x="2035" y="1260" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">SQL</text>
-<rect x="2130" y="1320" width="240" height="105" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<path d="M2130 1220 H1940" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<text x="2035" y="1260" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">sql</text>
+<rect x="2130" y="1320" width="240" height="105" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="2250.0" y="1381.34" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#111">select_list</text>
-<path d="M1940 1360 H2130" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<text x="2035" y="1325" font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#111">SQL, город</text>
-<rect x="2450" y="1320" width="210" height="105" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<path d="M1940 1360 H2130" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<text x="2035" y="1325" font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#111">sql, params</text>
+<rect x="2450" y="1320" width="210" height="105" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="2555.0" y="1364.66" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#111">DBContext</text>
 <text x="2555.0" y="1396.66" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#111">Manager</text>
-<path d="M2370 1360 H2450" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M2450 1410 H2370" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
-<path d="M2130 1410 H1940" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<path d="M2370 1360 H2450" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M2450 1410 H2370" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<path d="M2130 1410 H1940" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
 <text x="2035" y="1450" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">строки</text>
-<path d="M1690 1490 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<path d="M1690 1490 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
 <text x="1327.5" y="1525" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">ResultInfo</text>
-<rect x="280" y="1620" width="320" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="280" y="1620" width="320" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="1667.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">query_result.html</text>
 <text x="440.0" y="1700.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">rows</text>
-<path d="M815 1545 V1675.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M280 1675.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M815 1545 V1675.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M280 1675.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="133" y="1768" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">результат</text>
 <text x="1350" y="1850" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">Неверные параметры</text>
-<rect x="665" y="1890" width="300" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="665" y="1890" width="300" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="815.0" y="1938.84" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#111">query_handler</text>
-<rect x="1690" y="1890" width="250" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="1690" y="1890" width="250" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="1815.0" y="1938.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">model_route</text>
-<path d="M1690 1930 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<path d="M1690 1930 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
 <text x="1327.5" y="1965" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">ошибка 400</text>
-<rect x="280" y="2005" width="320" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="280" y="2005" width="320" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="2052.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">suppliers.html</text>
 <text x="440.0" y="2085.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">error, values</text>
-<path d="M815 1970 V2060.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M280 2060.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M815 1970 V2060.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M280 2060.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="133" y="2153" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">HTTP 400</text>
 <text x="1350" y="2170" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">Ошибка БД</text>
-<rect x="665" y="2210" width="300" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="665" y="2210" width="300" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="815.0" y="2258.84" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#111">query_handler</text>
-<rect x="1690" y="2210" width="250" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="1690" y="2210" width="250" height="80" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="1815.0" y="2258.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">model_route</text>
-<path d="M1690 2250 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<path d="M1690 2250 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
 <text x="1327.5" y="2285" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">ошибка 503</text>
-<rect x="280" y="2325" width="320" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="280" y="2325" width="320" height="110" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="2372.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">suppliers.html</text>
 <text x="440.0" y="2405.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">error, values</text>
-<path d="M815 2290 V2380.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M280 2380.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M815 2290 V2380.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M280 2380.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="133" y="2473" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">HTTP 503</text>
 <text x="1350" y="2490" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">Нет авторизации / нет доступа</text>
-<rect x="665" y="2535" width="300" height="190" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="665" y="2535" width="300" height="190" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="815.0" y="2638.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">query_handler</text>
-<path d="M110 2575 H665" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M110 2575 H665" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="385" y="2521" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">открыть запрос</text>
 <text x="1255" y="2550" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Передача управления</text>
 <text x="1255" y="2580" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">декоратору group_required</text>
-<path d="M965 2600 H1545" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M965 2600 H1545" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="1255" y="2635" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Управление к декоратору вернулось</text>
 <text x="1255" y="2665" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">нет сессии / нет права</text>
-<path d="M1545 2687 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
-<rect x="280" y="2795" width="320" height="78" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<path d="M1545 2687 H965" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<rect x="280" y="2795" width="320" height="78" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="2842.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">login.html</text>
-<path d="M815 2725 V2834.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M280 2834.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M815 2725 V2834.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M280 2834.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="133" y="2911" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">форма входа</text>
-<rect x="280" y="2950" width="320" height="78" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<rect x="280" y="2950" width="320" height="78" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="2997.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#111">403.html</text>
-<path d="M815 2725 V2989.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M280 2989.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M815 2725 V2989.0 H600" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M280 2989.0 H110" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
 <text x="133" y="3066" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111">Доступ запрещён</text>
-</svg>
+<text x="2410" y="1300" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#111">db_config</text></svg>

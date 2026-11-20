@@ -57,6 +57,18 @@
 
 Проверка доступа условно показана исходящей и обратной стрелками у обработчика Controller. В коде обёртка `group_required` выполняется до тела обработчика.
 
+Перед каждым GET и POST вызывается `catalog(provider)`: два вызова `select_list(sql, {})` читают поставщиков и заготовки. Это чтение выполняется и перед добавлением строки, и перед приёмкой. Сам `save_invoice(provider, draft)` сохраняет поставку через `cursor.execute()` в одной транзакции.
+
+| Вызов | Передаваемые параметры |
+| --- | --- |
+| `SQLProvider(folder)` | Путь к папке `app/invoice_bp/sql` |
+| `provider.get(filename)` | Имя SQL-файла: `suppliers.sql`, `workpieces.sql`, `create_invoice.sql`, `create_item.sql` или `update_stock.sql`; возвращается текст SQL |
+| `select_list(sql, params)` | Текст SELECT и пустой словарь `{}` для чтения каталога |
+| `with DBContextManager(db_config) as cursor` | `current_app.config['db_config']`: адрес, порт, база, пользователь, пароль и тайм-аут; `__enter__()` возвращает курсор |
+| `cursor.execute(sql, params)` — накладная | SQL из `create_invoice.sql` и `(supplier_id, delivered_at, total)` |
+| `cursor.execute(sql, params)` — строка | SQL из `create_item.sql` и `(invoice_id, workpiece_id, price, quantity)` |
+| `cursor.execute(sql, params)` — остаток | SQL из `update_stock.sql` и `(workpiece_id, price, quantity, delivered_at)` |
+
 ### 2.2. Структуры данных основного бизнес-процесса
 
 Черновик находится в `session['invoice_draft']`:
@@ -130,6 +142,8 @@
 ![Поставщики выбранного города](diagrams/03-query.png)
 
 Рис. 4. Системная диаграмма последовательности запроса поставщиков выбранного города
+
+Для этого запроса провайдер создан с папкой `app/query_bp/sql`; `get('suppliers.sql')` возвращает SQL. В `select_list(sql, {'city': city})` передаются SQL и город. Менеджер БД получает только `db_config`, а `cursor.execute(sql, [city])` — запрос и значение параметра.
 
 ### 3.3. Требования к шаблонам
 
