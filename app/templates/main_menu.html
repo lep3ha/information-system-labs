@@ -6,6 +6,9 @@
 <ul>
     <li><a href="{{ url_for('query_bp.query_menu_handler') }}">Работа с запросами</a></li>
     <li><a href="{{ url_for('invoice_bp.invoice_index') }}">Приёмка поставки заготовок</a></li>
+    {% if 'reports_bp' in config.db_access.get(session.user_group, []) %}
+    <li><a href="{{ url_for('reports_bp.report_menu') }}">Работа с отчётами</a></li>
+    {% endif %}
     <li><a href="{{ url_for('exit_func') }}">Закончить работу</a></li>
 </ul>
 {% endblock %}

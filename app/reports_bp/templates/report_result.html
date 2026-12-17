@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ report.title }} — Поставка заготовок{% endblock %}
+{% block content %}
+<h1>{{ report.title }}</h1>
+<p>Отчётный период {{ period }}</p>
+{% if selection %}<h2>{{ selection.label }}</h2>{% endif %}
+<table>
+    <thead>
+        <tr>{% for key, title in report.columns %}<th scope="col">{{ title }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+        {% for row in rows %}
+        <tr>{% for key, title in report.columns %}<td>{{ row[key] }}</td>{% endfor %}</tr>
+        {% endfor %}
+    </tbody>
+</table>
+<p><a href="{{ url_for('reports_bp.report_handler', report_name=report_name) }}">Выбрать другой период</a></p>
+<p><a href="{{ url_for('reports_bp.report_menu') }}">Вернуться в меню отчётов</a></p>
+<p><a href="{{ url_for('main_menu') }}">Вернуться в главное меню</a></p>
+{% endblock %}

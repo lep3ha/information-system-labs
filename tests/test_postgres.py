@@ -1,7 +1,9 @@
 import json
 import os
+from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal
 from pathlib import Path
+from threading import Barrier
 import unittest
 from uuid import uuid4
 from unittest.mock import patch
@@ -30,7 +32,7 @@ class PostgreSQLTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         with cls.connection.cursor() as cursor:
             cursor.execute(sql.SQL("SET search_path TO {}").format(sql.Identifier(cls.schema)))
-            for filename in ("tables.sql", "input_data.sql", "auth.sql"):
+            for filename in ("tables.sql", "input_data.sql", "auth.sql", "reports.sql"):
                 cursor.execute((root / "app/db/db_data" / filename).read_text(encoding="utf-8"))
 
     @classmethod
@@ -207,6 +209,141 @@ class PostgreSQLTests(unittest.TestCase):
         with DBContextManager(self.db_config) as cursor:
             cursor.execute("SELECT name FROM workpiece_type WHERE name IN (%s, %s)", ("Проверка фиксации", "Проверка отката"))
             self.assertEqual(cursor.fetchall(), [("Проверка фиксации",)])
+
+    def test_report_aggregates_and_month_boundaries(self):
+        def request_report(report, action, **values):
+            return self.client.post(f"/reports/{report}", data={
+                "year": "2026", "month": "3", "action": action, **values,
+            })
+
+        for report in ("workpieces", "supplier", "materials"):
+            with self.subTest(report=report):
+                self.assertIn("ещё не создан", request_report(report, "view").get_data(as_text=True))
+                self.assertIn("Отчёт создан", request_report(report, "create").get_data(as_text=True))
+                self.assertIn("уже создан", request_report(report, "create").get_data(as_text=True))
+
+        html = request_report("supplier", "view").get_data(as_text=True)
+        self.assertIn("МеталлСнаб", html)
+        self.assertIn("Невский кузнечный завод", html)
+        self.assertNotIn("Литейный двор", html)
+        for supplier_id, supplier, other_workpiece in (
+            ("1", "МеталлСнаб", "Поковка вала"),
+            ("2", "Невский кузнечный завод", "Круг стальной"),
+        ):
+            response = request_report("supplier", "view", filter_value=supplier_id)
+            self.assertEqual(response.status_code, 200)
+            self.assertIn(supplier, response.get_data(as_text=True))
+            self.assertNotIn(other_workpiece, response.get_data(as_text=True))
+
+        with DBContextManager(self.db_config) as cursor:
+            cursor.execute("""
+                SELECT count(*), count(DISTINCT workpiece_id), sum(quantity), sum(total)
+                FROM monthly_workpiece_report WHERE report_year = 2026 AND report_month = 3
+            """)
+            self.assertEqual(cursor.fetchone(), (7, 4, 63, Decimal("54100.00")))
+            cursor.execute("""
+                SELECT supplier_id, sum(total) FROM monthly_supplier_report
+                WHERE report_year = 2026 AND report_month = 3
+                GROUP BY supplier_id ORDER BY supplier_id
+            """)
+            self.assertEqual(cursor.fetchall(), [(1, Decimal("41100.00")), (2, Decimal("13000.00"))])
+            cursor.execute("""
+                SELECT material, quantity, weight, total FROM monthly_material_report
+                WHERE report_year = 2026 AND report_month = 3
+            """)
+            self.assertEqual(set(cursor.fetchall()), {
+                ("Сталь 45", 24, Decimal("60.000"), Decimal("22600.00")),
+                ("Сталь Ст3", 9, Decimal("70.650"), Decimal("18500.00")),
+                ("Сталь 40Х", 20, Decimal("84.000"), Decimal("10000.00")),
+                ("Сталь 20", 10, Decimal("18.000"), Decimal("3000.00")),
+            })
+
+        response = self.client.post("/reports/workpieces", data={
+            "year": "2026", "month": "4", "action": "create",
+        })
+        self.assertIn("Отчёт создан", response.get_data(as_text=True))
+        with DBContextManager(self.db_config) as cursor:
+            cursor.execute("SELECT quantity, total FROM monthly_workpiece_report WHERE report_month = 4")
+            self.assertEqual(cursor.fetchall(), [(1, Decimal("1000.00"))])
+
+    def test_report_concurrent_creation(self):
+        from app.reports_bp.model_route import provider
+
+        start = Barrier(2, timeout=10)
+
+        def create_report():
+            with DBContextManager(self.db_config) as cursor:
+                start.wait()
+                cursor.execute(provider.get("create_supplier.sql"), (2026, 2))
+                return cursor.fetchone()[0]
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            first = executor.submit(create_report)
+            second = executor.submit(create_report)
+            self.assertCountEqual([first.result(), second.result()], ["created", "exists"])
+        with DBContextManager(self.db_config) as cursor:
+            cursor.execute("SELECT count(*) FROM monthly_supplier_report WHERE report_month = 2")
+            self.assertEqual(cursor.fetchone()[0], 2)
+
+    def test_report_rollback_and_retry(self):
+        from app.reports_bp.model_route import provider
+
+        statement = provider.get("create_workpieces.sql")
+        with self.assertRaises(psycopg2.errors.CheckViolation):
+            with DBContextManager(self.db_config) as cursor:
+                cursor.execute("""
+                    ALTER TABLE monthly_workpiece_report ADD CHECK (workpiece_id <> 6)
+                """)
+                cursor.execute(statement, (2026, 2))
+        with DBContextManager(self.db_config) as cursor:
+            cursor.execute("SELECT count(*) FROM monthly_workpiece_report WHERE report_month = 2")
+            self.assertEqual(cursor.fetchone()[0], 0)
+            cursor.execute(statement, (2026, 2))
+            self.assertEqual(cursor.fetchone()[0], "created")
+
+    def test_report_empty_period_and_saved_snapshot(self):
+        from app.reports_bp.model_route import provider
+
+        statement = provider.get("create_materials.sql")
+        with DBContextManager(self.db_config) as cursor:
+            cursor.execute(statement, (2026, 1))
+            self.assertEqual(cursor.fetchone()[0], "no_data")
+            cursor.execute(statement, (9999, 1))
+            self.assertEqual(cursor.fetchone()[0], "invalid_period")
+
+        # Roll back the January deliveries and report to keep the fixtures intact.
+        with self.assertRaisesRegex(RuntimeError, "rollback fixture"):
+            with DBContextManager(self.db_config) as cursor:
+                cursor.execute("""
+                    INSERT INTO invoice (supplier_id, delivered_at, total)
+                    VALUES (1, '2026-01-31 23:59:59+03', 1000.00)
+                    RETURNING id
+                """)
+                invoice_id = cursor.fetchone()[0]
+                cursor.execute("""
+                    INSERT INTO invoice_item (invoice_id, workpiece_id, price, quantity)
+                    VALUES (%s, 1, 1000.00, 1)
+                """, (invoice_id,))
+                cursor.execute(statement, (2026, 1))
+                self.assertEqual(cursor.fetchone()[0], "created")
+                cursor.execute("""
+                    INSERT INTO invoice (supplier_id, delivered_at, total)
+                    VALUES (1, '2026-01-15 12:00:00+03', 2000.00)
+                    RETURNING id
+                """)
+                late_invoice_id = cursor.fetchone()[0]
+                cursor.execute("""
+                    INSERT INTO invoice_item (invoice_id, workpiece_id, price, quantity)
+                    VALUES (%s, 1, 1000.00, 2)
+                """, (late_invoice_id,))
+                cursor.execute("UPDATE workpiece SET material = 'Другой материал' WHERE id = 1")
+                cursor.execute(statement, (2026, 1))
+                self.assertEqual(cursor.fetchone()[0], "exists")
+                cursor.execute(provider.get("view_materials.sql"), (2026, 1))
+                self.assertEqual(cursor.fetchall(), [
+                    ("Сталь 45", 1, Decimal("2.500"), Decimal("1000.00")),
+                ])
+                raise RuntimeError("rollback fixture")
 
     def test_receiving_invoice_stock_and_atomic_rollback(self):
         from app.invoice_bp.route import provider

@@ -1,0 +1,41 @@
+{
+  "workpieces": {
+    "title": "Поставленные заготовки за месяц",
+    "create_sql": "create_workpieces.sql",
+    "view_sql": "view_workpieces.sql",
+    "columns": [
+      ["workpiece_id", "Код заготовки"],
+      ["workpiece_name", "Наименование"],
+      ["price", "Цена за штуку, руб."],
+      ["quantity", "Количество, шт."],
+      ["total", "Стоимость, руб."]
+    ]
+  },
+  "supplier": {
+    "title": "Поставки конкретного поставщика за месяц",
+    "create_sql": "create_supplier.sql",
+    "view_sql": "view_supplier.sql",
+    "filter": {
+      "label": "Поставщик",
+      "options_sql": "supplier_options.sql"
+    },
+    "columns": [
+      ["workpiece_id", "Код заготовки"],
+      ["workpiece_name", "Наименование"],
+      ["price", "Цена за штуку, руб."],
+      ["quantity", "Количество, шт."],
+      ["total", "Стоимость, руб."]
+    ]
+  },
+  "materials": {
+    "title": "Поступление заготовок по материалам за месяц",
+    "create_sql": "create_materials.sql",
+    "view_sql": "view_materials.sql",
+    "columns": [
+      ["material", "Материал"],
+      ["quantity", "Количество, шт."],
+      ["weight", "Общий вес, кг"],
+      ["total", "Стоимость, руб."]
+    ]
+  }
+}

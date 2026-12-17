@@ -1,4 +1,4 @@
 {
-  "admin": ["query_bp", "invoice_bp"],
+  "admin": ["query_bp", "invoice_bp", "reports_bp"],
   "storekeeper": ["invoice_bp"]
 }
