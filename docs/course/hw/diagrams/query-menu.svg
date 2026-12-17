@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1850" height="1470" viewBox="0 0 1850 1470">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5 L0 10 Z" fill="#111"/></marker></defs>
+<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#111" stroke-width="3.5"><circle cx="105" cy="48" r="18" /><path d="M105 66 V123 M70 91 H140 M105 123 L73 163 M105 123 L137 163" /></g>
+
+<text xmlns="http://www.w3.org/2000/svg" x="105" y="203" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">Пользователь</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="360" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">V</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="360" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">View</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="1030" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">C</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="1030" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">Controller</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="1690" y="105" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#111">M</text>
+
+<text xmlns="http://www.w3.org/2000/svg" x="1690" y="154" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#111">Model</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M220 210 V1440" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M510 210 V1440" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1550 210 V1440" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1830 210 V1440" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+
+<rect x="555" y="245" width="370" height="190" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="740.0" y="349.18" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">query_menu_handler</text>
+<path d="M105 285 H555" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="330" y="262" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">работа с запросами</text>
+<text x="365.0" y="324" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Передача управления</text>
+<text x="365.0" y="342" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">декоратору group_required</text>
+<path d="M555 351 H175" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<text x="365.0" y="373" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Управление к декоратору вернулось</text>
+<text x="365.0" y="395" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">доступ разрешён</text>
+<path d="M175 413 H555" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<rect x="240" y="515" width="250" height="75" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="365.0" y="561.68" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">query_menu.html</text>
+<path d="M740 435 V552 H490" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M240 552 H105" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="110" y="625" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">меню запросов</text>
+<text x="925" y="625" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">Нет авторизации</text>
+<rect x="555" y="660" width="370" height="190" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="740.0" y="764.18" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">query_menu_handler</text>
+<path d="M105 700 H555" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="330" y="677" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">открыть меню</text>
+<text x="365.0" y="739" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Передача управления</text>
+<text x="365.0" y="757" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">декоратору group_required</text>
+<path d="M555 766 H175" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<text x="365.0" y="788" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Управление к декоратору вернулось</text>
+<text x="365.0" y="810" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">нет сессии: redirect /auth/</text>
+<path d="M175 828 H555" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<rect x="240" y="930" width="250" height="75" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="365.0" y="976.68" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">login.html</text>
+<path d="M740 850 V967 H490" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M240 967 H105" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="110" y="1040" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">форма входа</text>
+<text x="925" y="1040" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">Нет доступа</text>
+<rect x="555" y="1075" width="370" height="190" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="740.0" y="1179.18" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">query_menu_handler</text>
+<path d="M105 1115 H555" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="330" y="1092" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">открыть меню</text>
+<text x="365.0" y="1154" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Передача управления</text>
+<text x="365.0" y="1172" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">декоратору group_required</text>
+<path d="M555 1181 H175" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" />
+<text x="365.0" y="1203" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Управление к декоратору вернулось</text>
+<text x="365.0" y="1225" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">HTTP 403</text>
+<path d="M175 1243 H555" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="9 8" />
+<rect x="240" y="1345" width="250" height="75" rx="18" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="365.0" y="1391.68" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#111">403.html</text>
+<path d="M740 1265 V1382 H490" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M240 1382 H105" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="110" y="1455" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#111">Доступ запрещён</text>
+<text x="1250" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#111">Меню из QUERIES. Вызовов модели и БД нет</text>
+</svg>

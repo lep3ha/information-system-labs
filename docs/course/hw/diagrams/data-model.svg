@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="960" viewBox="0 0 1580 960">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="32" font-size="23" fill="#202020" font-weight="bold">workpiece_type</text>
+<rect x="34" y="41" width="336" height="33" fill="white" stroke="#525252" />
+<text x="41" y="64" font-size="20" fill="#202020">id</text>
+<text x="41" y="99" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 41 V74" stroke="#777" />
+<text x="209" y="64" font-size="20" fill="#202020">name</text>
+<text x="209" y="99" font-size="18" fill="#555b68" font-weight="bold">UQ</text>
+<path d="M34 104 H1546" stroke="#e0e0e0" />
+<text x="36" y="122" font-size="23" fill="#202020" font-weight="bold">workpiece</text>
+<rect x="34" y="131" width="840" height="33" fill="white" stroke="#525252" />
+<text x="41" y="154" font-size="20" fill="#202020">id</text>
+<text x="41" y="189" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 131 V164" stroke="#777" />
+<text x="209" y="154" font-size="20" fill="#202020">type_id</text>
+<text x="209" y="189" font-size="18" fill="#297440" font-weight="bold">FK</text>
+<path d="M370 131 V164" stroke="#777" />
+<text x="377" y="154" font-size="20" fill="#202020">name</text>
+<path d="M538 131 V164" stroke="#777" />
+<text x="545" y="154" font-size="20" fill="#202020">weight</text>
+<path d="M706 131 V164" stroke="#777" />
+<text x="713" y="154" font-size="20" fill="#202020">material</text>
+<path d="M34 194 H1546" stroke="#e0e0e0" />
+<text x="36" y="212" font-size="23" fill="#202020" font-weight="bold">stock_balance</text>
+<rect x="34" y="221" width="672" height="33" fill="white" stroke="#525252" />
+<text x="41" y="244" font-size="20" fill="#202020">workpiece_id</text>
+<text x="41" y="279" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<text x="77" y="279" font-size="18" fill="#297440" font-weight="bold">FK</text>
+<path d="M202 221 V254" stroke="#777" />
+<text x="209" y="244" font-size="20" fill="#202020">price</text>
+<text x="209" y="279" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M370 221 V254" stroke="#777" />
+<text x="377" y="244" font-size="20" fill="#202020">quantity</text>
+<path d="M538 221 V254" stroke="#777" />
+<text x="545" y="244" font-size="20" fill="#202020">updated_at</text>
+<path d="M34 284 H1546" stroke="#e0e0e0" />
+<text x="36" y="302" font-size="23" fill="#202020" font-weight="bold">supplier</text>
+<rect x="34" y="311" width="840" height="33" fill="white" stroke="#525252" />
+<text x="41" y="334" font-size="20" fill="#202020">id</text>
+<text x="41" y="369" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 311 V344" stroke="#777" />
+<text x="209" y="334" font-size="20" fill="#202020">company_name</text>
+<path d="M370 311 V344" stroke="#777" />
+<text x="377" y="334" font-size="20" fill="#202020">city</text>
+<path d="M538 311 V344" stroke="#777" />
+<text x="545" y="334" font-size="20" fill="#202020">phone</text>
+<path d="M706 311 V344" stroke="#777" />
+<text x="713" y="334" font-size="20" fill="#202020">contract_date</text>
+<path d="M34 374 H1546" stroke="#e0e0e0" />
+<text x="36" y="392" font-size="23" fill="#202020" font-weight="bold">invoice</text>
+<rect x="34" y="401" width="672" height="33" fill="white" stroke="#525252" />
+<text x="41" y="424" font-size="20" fill="#202020">id</text>
+<text x="41" y="459" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 401 V434" stroke="#777" />
+<text x="209" y="424" font-size="20" fill="#202020">supplier_id</text>
+<text x="209" y="459" font-size="18" fill="#297440" font-weight="bold">FK</text>
+<path d="M370 401 V434" stroke="#777" />
+<text x="377" y="424" font-size="20" fill="#202020">delivered_at</text>
+<path d="M538 401 V434" stroke="#777" />
+<text x="545" y="424" font-size="20" fill="#202020">total</text>
+<path d="M34 464 H1546" stroke="#e0e0e0" />
+<text x="36" y="482" font-size="23" fill="#202020" font-weight="bold">invoice_item</text>
+<rect x="34" y="491" width="840" height="33" fill="white" stroke="#525252" />
+<text x="41" y="514" font-size="20" fill="#202020">id</text>
+<text x="41" y="549" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 491 V524" stroke="#777" />
+<text x="209" y="514" font-size="20" fill="#202020">invoice_id</text>
+<text x="209" y="549" font-size="18" fill="#297440" font-weight="bold">FK</text>
+<path d="M370 491 V524" stroke="#777" />
+<text x="377" y="514" font-size="20" fill="#202020">workpiece_id</text>
+<text x="377" y="549" font-size="18" fill="#297440" font-weight="bold">FK</text>
+<path d="M538 491 V524" stroke="#777" />
+<text x="545" y="514" font-size="20" fill="#202020">price</text>
+<path d="M706 491 V524" stroke="#777" />
+<text x="713" y="514" font-size="20" fill="#202020">quantity</text>
+<path d="M34 554 H1546" stroke="#e0e0e0" />
+<text x="36" y="572" font-size="23" fill="#202020" font-weight="bold">internal_user</text>
+<rect x="34" y="581" width="672" height="33" fill="white" stroke="#525252" />
+<text x="41" y="604" font-size="20" fill="#202020">user_id</text>
+<text x="41" y="639" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 581 V614" stroke="#777" />
+<text x="209" y="604" font-size="20" fill="#202020">login</text>
+<text x="209" y="639" font-size="18" fill="#555b68" font-weight="bold">UQ</text>
+<path d="M370 581 V614" stroke="#777" />
+<text x="377" y="604" font-size="20" fill="#202020">password_hash</text>
+<path d="M538 581 V614" stroke="#777" />
+<text x="545" y="604" font-size="20" fill="#202020">user_group</text>
+<path d="M34 644 H1546" stroke="#e0e0e0" />
+<text x="36" y="662" font-size="23" fill="#202020" font-weight="bold">monthly_workpiece_report</text>
+<rect x="34" y="671" width="1176" height="33" fill="white" stroke="#525252" />
+<text x="41" y="694" font-size="20" fill="#202020">report_year</text>
+<text x="41" y="729" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 671 V704" stroke="#777" />
+<text x="209" y="694" font-size="20" fill="#202020">report_month</text>
+<text x="209" y="729" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M370 671 V704" stroke="#777" />
+<text x="377" y="694" font-size="20" fill="#202020">workpiece_id</text>
+<text x="377" y="729" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M538 671 V704" stroke="#777" />
+<text x="545" y="694" font-size="20" fill="#202020">workpiece_name</text>
+<path d="M706 671 V704" stroke="#777" />
+<text x="713" y="694" font-size="20" fill="#202020">price</text>
+<text x="713" y="729" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M874 671 V704" stroke="#777" />
+<text x="881" y="694" font-size="20" fill="#202020">quantity</text>
+<path d="M1042 671 V704" stroke="#777" />
+<text x="1049" y="694" font-size="20" fill="#202020">total</text>
+<path d="M34 734 H1546" stroke="#e0e0e0" />
+<text x="36" y="752" font-size="23" fill="#202020" font-weight="bold">monthly_supplier_report</text>
+<rect x="34" y="761" width="1512" height="33" fill="white" stroke="#525252" />
+<text x="41" y="784" font-size="20" fill="#202020">report_year</text>
+<text x="41" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 761 V794" stroke="#777" />
+<text x="209" y="784" font-size="20" fill="#202020">report_month</text>
+<text x="209" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M370 761 V794" stroke="#777" />
+<text x="377" y="784" font-size="20" fill="#202020">supplier_id</text>
+<text x="377" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M538 761 V794" stroke="#777" />
+<text x="545" y="784" font-size="20" fill="#202020">supplier_name</text>
+<path d="M706 761 V794" stroke="#777" />
+<text x="713" y="784" font-size="20" fill="#202020">workpiece_id</text>
+<text x="713" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M874 761 V794" stroke="#777" />
+<text x="881" y="784" font-size="20" fill="#202020">workpiece_name</text>
+<path d="M1042 761 V794" stroke="#777" />
+<text x="1049" y="784" font-size="20" fill="#202020">price</text>
+<text x="1049" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M1210 761 V794" stroke="#777" />
+<text x="1217" y="784" font-size="20" fill="#202020">quantity</text>
+<path d="M1378 761 V794" stroke="#777" />
+<text x="1385" y="784" font-size="20" fill="#202020">total</text>
+<path d="M34 824 H1546" stroke="#e0e0e0" />
+<text x="36" y="842" font-size="23" fill="#202020" font-weight="bold">monthly_material_report</text>
+<rect x="34" y="851" width="1008" height="33" fill="white" stroke="#525252" />
+<text x="41" y="874" font-size="20" fill="#202020">report_year</text>
+<text x="41" y="909" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M202 851 V884" stroke="#777" />
+<text x="209" y="874" font-size="20" fill="#202020">report_month</text>
+<text x="209" y="909" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M370 851 V884" stroke="#777" />
+<text x="377" y="874" font-size="20" fill="#202020">material</text>
+<text x="377" y="909" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M538 851 V884" stroke="#777" />
+<text x="545" y="874" font-size="20" fill="#202020">quantity</text>
+<path d="M706 851 V884" stroke="#777" />
+<text x="713" y="874" font-size="20" fill="#202020">weight</text>
+<path d="M874 851 V884" stroke="#777" />
+<text x="881" y="874" font-size="20" fill="#202020">total</text>
+<path d="M34 914 H1546" stroke="#e0e0e0" />
+<text x="36" y="940" font-size="20" fill="#202020">PK — первичный ключ     FK — внешний ключ     UQ — уникальное поле</text>
+</g>
+</svg>

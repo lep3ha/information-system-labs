@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3040" height="2770" viewBox="0 0 3040 2770">
+<rect width="100%" height="100%" fill="white" />
+<g font-family="Arial, sans-serif" fill="#111">
+<g fill="none" stroke="#111" stroke-width="3.5"><circle cx="110" cy="48" r="18" /><path d="M110 66 V123 M75 91 H145 M110 123 L78 163 M110 123 L142 163" /></g>
+<text x="110" y="203" text-anchor="middle" font-size="25">Пользователь</text>
+<text x="440" y="105" text-anchor="middle" font-size="72">V</text>
+<text x="440" y="154" text-anchor="middle" font-size="28">View</text>
+<text x="830" y="105" text-anchor="middle" font-size="72">C</text>
+<text x="830" y="154" text-anchor="middle" font-size="28">Controller</text>
+<text x="2280" y="105" text-anchor="middle" font-size="72">M</text>
+<text x="2280" y="154" text-anchor="middle" font-size="28">Model</text>
+<path d="M250 210 V2740" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M630 210 V2740" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1540 210 V2740" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M3010 210 V2740" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<text x="1250" y="245" text-anchor="middle" font-size="27">Отчёт существует, нет поставок или месяц не завершён</text>
+<rect x="665" y="283" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="325" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<path d="M110 361 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 361 L654 356 L654 366 Z" />
+<text x="387.5" y="345" text-anchor="middle" font-size="21">Год, месяц, «Создать»</text>
+<rect x="1600" y="367" width="330" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1765.0" y="460.0" text-anchor="middle" font-size="24">model_route → create_report</text>
+<path d="M995 393 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 393 L1589 388 L1589 398 Z" />
+<text x="1297.5" y="377" text-anchor="middle" font-size="21">Тип отчёта, период</text>
+<rect x="2650" y="367" width="325" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2812.5" y="445.0" text-anchor="middle" font-size="24">PostgreSQL</text>
+<text x="2812.5" y="474.0" text-anchor="middle" font-size="24">Хранимая процедура</text>
+<path d="M1930 421 H2650" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2650 421 L2639 416 L2639 426 Z" />
+<text x="2290.0" y="379" text-anchor="middle" font-size="21">CALL через курсор</text>
+<text x="2290.0" y="405" text-anchor="middle" font-size="21">DBContextManager</text>
+<path d="M2650 503 H1930" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1930 503 L1941 498 L1941 508 Z" />
+<text x="2290.0" y="487" text-anchor="middle" font-size="21">exists / no_data / invalid_period</text>
+<path d="M1600 520 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 520 L1006 515 L1006 525 Z" />
+<text x="1297.5" y="548" text-anchor="middle" font-size="21">Результат или HTTP 400</text>
+<rect x="280" y="628" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="678.0" text-anchor="middle" font-size="24">report_form.html</text>
+<path d="M830 583 V670 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 670 L611 665 L611 675 Z" />
+<path d="M280 670 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 670 L121 665 L121 675 Z" />
+<text x="120" y="715" text-anchor="middle" font-size="21">Сообщение</text>
+<text x="1250" y="780" text-anchor="middle" font-size="27">Просмотр отчёта. Период неверен</text>
+<rect x="665" y="818" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="860" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<path d="M110 896 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 896 L654 891 L654 901 Z" />
+<text x="387.5" y="880" text-anchor="middle" font-size="21">Год, месяц, «Просмотреть»</text>
+<rect x="1600" y="902" width="330" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1765.0" y="995.0" text-anchor="middle" font-size="24">model_route → report_period</text>
+<path d="M995 928 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 928 L1589 923 L1589 933 Z" />
+<text x="1297.5" y="912" text-anchor="middle" font-size="21">Значения формы</text>
+<text x="2310" y="1100" text-anchor="middle" font-size="21">Проверка года и месяца завершается до открытия подключения</text>
+<path d="M1600 1055 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 1055 L1006 1050 L1006 1060 Z" />
+<text x="1297.5" y="1083" text-anchor="middle" font-size="21">Ошибка 400</text>
+<rect x="280" y="1163" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="1213.0" text-anchor="middle" font-size="24">report_form.html</text>
+<path d="M830 1118 V1205 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 1205 L611 1200 L611 1210 Z" />
+<path d="M280 1205 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 1205 L121 1200 L121 1210 Z" />
+<text x="120" y="1250" text-anchor="middle" font-size="21">Сообщение</text>
+<text x="1250" y="1315" text-anchor="middle" font-size="27">Отчёт поставщика отсутствует или выбран недоступный поставщик</text>
+<rect x="665" y="1353" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="1395" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<path d="M110 1431 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 1431 L654 1426 L654 1436 Z" />
+<text x="387.5" y="1415" text-anchor="middle" font-size="21">Период и выбранный поставщик</text>
+<rect x="1600" y="1437" width="330" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1765.0" y="1530.0" text-anchor="middle" font-size="24">model_route → view_report</text>
+<path d="M995 1463 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 1463 L1589 1458 L1589 1468 Z" />
+<text x="1297.5" y="1447" text-anchor="middle" font-size="21">Параметры просмотра</text>
+<rect x="2650" y="1437" width="325" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2812.5" y="1515.0" text-anchor="middle" font-size="24">PostgreSQL</text>
+<text x="2812.5" y="1544.0" text-anchor="middle" font-size="24">monthly_supplier_report</text>
+<path d="M1930 1491 H2650" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2650 1491 L2639 1486 L2639 1496 Z" />
+<text x="2290.0" y="1449" text-anchor="middle" font-size="21">SELECT поставщиков за период</text>
+<text x="2290.0" y="1475" text-anchor="middle" font-size="21">supplier_options.sql → select_list</text>
+<path d="M2650 1573 H1930" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1930 1573 L1941 1568 L1941 1578 Z" />
+<text x="2290.0" y="1557" text-anchor="middle" font-size="21">Список поставщиков или пустой результат</text>
+<path d="M1600 1590 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 1590 L1006 1585 L1006 1595 Z" />
+<text x="1297.5" y="1618" text-anchor="middle" font-size="21">missing или filter / 400</text>
+<rect x="280" y="1698" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="1733.0" text-anchor="middle" font-size="24">report_form.html</text>
+<text x="440.0" y="1762.0" text-anchor="middle" font-size="24">report_filter.html</text>
+<path d="M830 1653 V1740 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 1740 L611 1735 L611 1745 Z" />
+<path d="M280 1740 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 1740 L121 1735 L121 1745 Z" />
+<text x="120" y="1785" text-anchor="middle" font-size="21">Сообщение</text>
+<text x="1250" y="1850" text-anchor="middle" font-size="27">Параметризованный запрос. Пустая выборка</text>
+<rect x="665" y="1888" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="1930" text-anchor="middle" font-size="24">query_handler (POST)</text>
+<path d="M110 1966 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 1966 L654 1961 L654 1971 Z" />
+<text x="387.5" y="1950" text-anchor="middle" font-size="21">Выполнить запрос</text>
+<rect x="1600" y="1972" width="330" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1765.0" y="2065.0" text-anchor="middle" font-size="24">model_route</text>
+<path d="M995 1998 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 1998 L1589 1993 L1589 2003 Z" />
+<text x="1297.5" y="1982" text-anchor="middle" font-size="21">Параметры запроса</text>
+<rect x="2650" y="1972" width="325" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2812.5" y="2050.0" text-anchor="middle" font-size="24">PostgreSQL</text>
+<text x="2812.5" y="2079.0" text-anchor="middle" font-size="24">supplier</text>
+<path d="M1930 2026 H2650" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2650 2026 L2639 2021 L2639 2031 Z" />
+<text x="2290.0" y="1984" text-anchor="middle" font-size="21">SELECT по городу</text>
+<text x="2290.0" y="2010" text-anchor="middle" font-size="21">suppliers.sql → select_list</text>
+<path d="M2650 2108 H1930" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1930 2108 L1941 2103 L1941 2113 Z" />
+<text x="2290.0" y="2092" text-anchor="middle" font-size="21">Пустой результат</text>
+<path d="M1600 2125 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 2125 L1006 2120 L1006 2130 Z" />
+<text x="1297.5" y="2153" text-anchor="middle" font-size="21">ResultInfo: пустой список</text>
+<rect x="280" y="2233" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="2283.0" text-anchor="middle" font-size="24">query_result.html</text>
+<path d="M830 2188 V2275 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 2275 L611 2270 L611 2280 Z" />
+<path d="M280 2275 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 2275 L121 2270 L121 2280 Z" />
+<text x="120" y="2320" text-anchor="middle" font-size="21">Нет записей</text>
+<text x="1220" y="2375" text-anchor="middle" font-size="27">Завершение работы</text>
+<rect x="665" y="2420" width="330" height="165" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="2462" text-anchor="middle" font-size="24">exit_func (GET)</text>
+<path d="M110 2498 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 2498 L654 2493 L654 2503 Z" />
+<text x="387.5" y="2482" text-anchor="middle" font-size="21">Закончить работу</text>
+<text x="830" y="2545" text-anchor="middle" font-size="21">Очистка сессии</text>
+<text x="1260" y="2495" text-anchor="middle" font-size="21">Вызовов модели и БД нет</text>
+<rect x="280" y="2618" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="2668.0" text-anchor="middle" font-size="24">exit.html</text>
+<path d="M830 2585 V2660 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 2660 L611 2655 L611 2665 Z" />
+<path d="M280 2660 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 2660 L121 2655 L121 2665 Z" />
+<text x="120" y="2705" text-anchor="middle" font-size="21">До свидания</text>
+</g>
+</svg>

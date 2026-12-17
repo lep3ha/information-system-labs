@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3040" height="3440" viewBox="0 0 3040 3440">
+<rect width="100%" height="100%" fill="white" />
+<g font-family="Arial, sans-serif" fill="#111">
+<g fill="none" stroke="#111" stroke-width="3.5"><circle cx="110" cy="48" r="18" /><path d="M110 66 V123 M75 91 H145 M110 123 L78 163 M110 123 L142 163" /></g>
+<text x="110" y="203" text-anchor="middle" font-size="25">Администратор</text>
+<text x="440" y="105" text-anchor="middle" font-size="72">V</text>
+<text x="440" y="154" text-anchor="middle" font-size="28">View</text>
+<text x="830" y="105" text-anchor="middle" font-size="72">C</text>
+<text x="830" y="154" text-anchor="middle" font-size="28">Controller</text>
+<text x="2280" y="105" text-anchor="middle" font-size="72">M</text>
+<text x="2280" y="154" text-anchor="middle" font-size="28">Model</text>
+<path d="M250 210 V3410" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M630 210 V3410" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1540 210 V3410" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M3010 210 V3410" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<rect x="665" y="250" width="330" height="265" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="292" text-anchor="middle" font-size="24">report_menu (GET)</text>
+<path d="M110 328 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 328 L654 323 L654 333 Z" />
+<text x="387.5" y="312" text-anchor="middle" font-size="21">Открыть отчёты</text>
+<path d="M665 408 H205" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M205 408 L216 403 L216 413 Z" />
+<text x="435.0" y="366" text-anchor="middle" font-size="21">Передача управления</text>
+<text x="435.0" y="392" text-anchor="middle" font-size="21">декоратору group_required</text>
+<path d="M205 494 H665" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M665 494 L654 489 L654 499 Z" />
+<text x="435.0" y="452" text-anchor="middle" font-size="21">Управление к декоратору вернулось</text>
+<text x="435.0" y="478" text-anchor="middle" font-size="21">доступ разрешён</text>
+<rect x="280" y="548" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="598.0" text-anchor="middle" font-size="24">report_menu.html</text>
+<path d="M830 515 V590 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 590 L611 585 L611 595 Z" />
+<path d="M280 590 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 590 L121 585 L121 595 Z" />
+<text x="120" y="635" text-anchor="middle" font-size="21">Меню отчётов</text>
+<rect x="665" y="710" width="330" height="265" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="752" text-anchor="middle" font-size="24">report_handler (GET)</text>
+<path d="M110 788 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 788 L654 783 L654 793 Z" />
+<text x="387.5" y="772" text-anchor="middle" font-size="21">Выбрать отчёт по поставщику</text>
+<path d="M665 868 H205" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M205 868 L216 863 L216 873 Z" />
+<text x="435.0" y="826" text-anchor="middle" font-size="21">Передача управления</text>
+<text x="435.0" y="852" text-anchor="middle" font-size="21">декоратору group_required</text>
+<path d="M205 954 H665" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M665 954 L654 949 L654 959 Z" />
+<text x="435.0" y="912" text-anchor="middle" font-size="21">Управление к декоратору вернулось</text>
+<text x="435.0" y="938" text-anchor="middle" font-size="21">доступ разрешён</text>
+<rect x="280" y="1008" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="1058.0" text-anchor="middle" font-size="24">report_form.html</text>
+<path d="M830 975 V1050 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 1050 L611 1045 L611 1055 Z" />
+<path d="M280 1050 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 1050 L121 1045 L121 1055 Z" />
+<text x="120" y="1095" text-anchor="middle" font-size="21">Год и месяц</text>
+<rect x="665" y="1170" width="330" height="890" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="1212" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<path d="M110 1248 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 1248 L654 1243 L654 1253 Z" />
+<text x="387.5" y="1232" text-anchor="middle" font-size="21">Год, месяц, «Создать»</text>
+<path d="M665 1328 H205" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M205 1328 L216 1323 L216 1333 Z" />
+<text x="435.0" y="1286" text-anchor="middle" font-size="21">Передача управления</text>
+<text x="435.0" y="1312" text-anchor="middle" font-size="21">декоратору group_required</text>
+<path d="M205 1414 H665" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M665 1414 L654 1409 L654 1419 Z" />
+<text x="435.0" y="1372" text-anchor="middle" font-size="21">Управление к декоратору вернулось</text>
+<text x="435.0" y="1398" text-anchor="middle" font-size="21">доступ разрешён</text>
+<rect x="1600" y="1420" width="260" height="610" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1730.0" y="1462" text-anchor="middle" font-size="24">model_route</text>
+<path d="M995 1460 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 1460 L1589 1455 L1589 1465 Z" />
+<text x="1297.5" y="1444" text-anchor="middle" font-size="21">Описание отчёта, действие, значения</text>
+<rect x="2040" y="1510" width="255" height="108" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2167.5" y="1557.0" text-anchor="middle" font-size="24">SQLProvider</text>
+<text x="2167.5" y="1586.0" text-anchor="middle" font-size="24">get()</text>
+<path d="M1860 1544 H2040" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2040 1544 L2029 1539 L2029 1549 Z" />
+<text x="1950.0" y="1528" text-anchor="middle" font-size="21">create_supplier.sql</text>
+<path d="M2040 1595 H1860" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1860 1595 L1871 1590 L1871 1600 Z" />
+<text x="1950.0" y="1579" text-anchor="middle" font-size="21">SQL</text>
+<rect x="2040" y="1700" width="255" height="270" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2167.5" y="1742" text-anchor="middle" font-size="24">create_report</text>
+<path d="M1860 1733 H2040" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2040 1733 L2029 1728 L2029 1738 Z" />
+<text x="1950.0" y="1717" text-anchor="middle" font-size="21">SQL, год, месяц</text>
+<rect x="2450" y="1760" width="235" height="155" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2567.5" y="1815.5" text-anchor="middle" font-size="24">DBContext</text>
+<text x="2567.5" y="1844.5" text-anchor="middle" font-size="24">Manager</text>
+<text x="2567.5" y="1873.5" text-anchor="middle" font-size="24">курсор</text>
+<path d="M2295 1790 H2450" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2450 1790 L2439 1785 L2439 1795 Z" />
+<text x="2372.5" y="1774" text-anchor="middle" font-size="21">курсор</text>
+<rect x="2800" y="1760" width="185" height="155" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2892.5" y="1845.5" text-anchor="middle" font-size="24">PostgreSQL</text>
+<path d="M2685 1790 H2800" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2800 1790 L2789 1785 L2789 1795 Z" />
+<text x="2742.5" y="1774" text-anchor="middle" font-size="21">CALL</text>
+<path d="M2800 1870 H2685" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M2685 1870 L2696 1865 L2696 1875 Z" />
+<text x="2742.5" y="1854" text-anchor="middle" font-size="21">Статус</text>
+<path d="M2450 1870 H2295" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M2295 1870 L2306 1865 L2306 1875 Z" />
+<text x="2372.5" y="1854" text-anchor="middle" font-size="21">Статус</text>
+<path d="M2040 1940 H1860" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1860 1940 L1871 1935 L1871 1945 Z" />
+<text x="1950.0" y="1924" text-anchor="middle" font-size="21">Статус</text>
+<path d="M1600 1990 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 1990 L1006 1985 L1006 1995 Z" />
+<text x="1297.5" y="2018" text-anchor="middle" font-size="21">ResultInfo</text>
+<rect x="280" y="2118" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="2153.0" text-anchor="middle" font-size="24">report_form.html</text>
+<text x="440.0" y="2182.0" text-anchor="middle" font-size="24">message, values</text>
+<path d="M830 2060 V2160 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 2160 L611 2155 L611 2165 Z" />
+<path d="M280 2160 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 2160 L121 2155 L121 2165 Z" />
+<text x="120" y="2205" text-anchor="middle" font-size="21">Статус</text>
+<text x="120" y="2231" text-anchor="middle" font-size="21">создания</text>
+<text x="1220" y="2290" text-anchor="middle" font-size="27">Неверный формат периода</text>
+<rect x="665" y="2350" width="330" height="100" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="2408.0" text-anchor="middle" font-size="24">report_handler</text>
+<rect x="1600" y="2350" width="260" height="100" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1730.0" y="2408.0" text-anchor="middle" font-size="24">model_route</text>
+<path d="M1600 2400 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 2400 L1006 2395 L1006 2405 Z" />
+<text x="1297.5" y="2384" text-anchor="middle" font-size="21">ResultInfo</text>
+<rect x="280" y="2483" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="2518.0" text-anchor="middle" font-size="24">report_form.html</text>
+<text x="440.0" y="2547.0" text-anchor="middle" font-size="24">error, values</text>
+<path d="M830 2450 V2525 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 2525 L611 2520 L611 2530 Z" />
+<path d="M280 2525 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 2525 L121 2520 L121 2530 Z" />
+<text x="120" y="2570" text-anchor="middle" font-size="21">HTTP 400</text>
+<text x="1220" y="2620" text-anchor="middle" font-size="27">Ошибка базы данных</text>
+<rect x="665" y="2680" width="330" height="100" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="2738.0" text-anchor="middle" font-size="24">report_handler</text>
+<rect x="1600" y="2680" width="260" height="100" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1730.0" y="2738.0" text-anchor="middle" font-size="24">model_route</text>
+<path d="M1600 2730 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 2730 L1006 2725 L1006 2735 Z" />
+<text x="1297.5" y="2714" text-anchor="middle" font-size="21">ResultInfo</text>
+<rect x="280" y="2813" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="2848.0" text-anchor="middle" font-size="24">report_form.html</text>
+<text x="440.0" y="2877.0" text-anchor="middle" font-size="24">error, values</text>
+<path d="M830 2780 V2855 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 2855 L611 2850 L611 2860 Z" />
+<path d="M280 2855 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 2855 L121 2850 L121 2860 Z" />
+<text x="120" y="2900" text-anchor="middle" font-size="21">HTTP 503</text>
+<text x="1220" y="2950" text-anchor="middle" font-size="27">Нет авторизации / нет доступа</text>
+<rect x="665" y="2990" width="330" height="265" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="3032" text-anchor="middle" font-size="24">report_handler</text>
+<path d="M110 3068 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 3068 L654 3063 L654 3073 Z" />
+<text x="387.5" y="3052" text-anchor="middle" font-size="21">Открыть форму</text>
+<path d="M665 3148 H205" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M205 3148 L216 3143 L216 3153 Z" />
+<text x="435.0" y="3106" text-anchor="middle" font-size="21">Передача управления</text>
+<text x="435.0" y="3132" text-anchor="middle" font-size="21">декоратору group_required</text>
+<path d="M205 3234 H665" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M665 3234 L654 3229 L654 3239 Z" />
+<text x="435.0" y="3192" text-anchor="middle" font-size="21">Управление к декоратору вернулось</text>
+<text x="435.0" y="3218" text-anchor="middle" font-size="21">нет сессии / нет права</text>
+<rect x="280" y="3278" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="3328.0" text-anchor="middle" font-size="24">login.html / 403.html</text>
+<path d="M830 3255 V3320 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 3320 L611 3315 L611 3325 Z" />
+<path d="M280 3320 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 3320 L121 3315 L121 3325 Z" />
+<text x="120" y="3365" text-anchor="middle" font-size="21">Форма входа</text>
+<text x="120" y="3391" text-anchor="middle" font-size="21">или отказ</text>
+</g>
+<text x="1235" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#111">Каталог отчётов из конфигурации, без SQL</text>
+<text x="1240" y="768" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#111">Форма периода, без SQL</text>
+<text x="1730" y="1510" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#111">report_period</text>
+<text x="2570" y="1940" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#111">На выходе: commit и закрытие ресурсов</text>
+<text x="2000" y="2340" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#111">Год и месяц проверены до подключения</text>
+</svg>

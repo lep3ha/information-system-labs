@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3040" height="2540" viewBox="0 0 3040 2540">
+<rect width="100%" height="100%" fill="white" />
+<g font-family="Arial, sans-serif" fill="#111">
+<g fill="none" stroke="#111" stroke-width="3.5"><circle cx="110" cy="48" r="18" /><path d="M110 66 V123 M75 91 H145 M110 123 L78 163 M110 123 L142 163" /></g>
+<text x="110" y="203" text-anchor="middle" font-size="25">Пользователь</text>
+<text x="440" y="105" text-anchor="middle" font-size="72">V</text>
+<text x="440" y="154" text-anchor="middle" font-size="28">View</text>
+<text x="830" y="105" text-anchor="middle" font-size="72">C</text>
+<text x="830" y="154" text-anchor="middle" font-size="28">Controller</text>
+<text x="2280" y="105" text-anchor="middle" font-size="72">M</text>
+<text x="2280" y="154" text-anchor="middle" font-size="28">Model</text>
+<path d="M250 210 V2510" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M630 210 V2510" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1540 210 V2510" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M3010 210 V2510" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<rect x="665" y="245" width="330" height="1200" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="287" text-anchor="middle" font-size="24">invoice_index (POST)</text>
+<path d="M110 323 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 323 L654 318 L654 328 Z" />
+<text x="387.5" y="307" text-anchor="middle" font-size="21">Нажать «Принять поставку»</text>
+<path d="M665 403 H205" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M205 403 L216 398 L216 408 Z" />
+<text x="435.0" y="361" text-anchor="middle" font-size="21">Передача управления</text>
+<text x="435.0" y="387" text-anchor="middle" font-size="21">декоратору group_required</text>
+<path d="M205 489 H665" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M665 489 L654 484 L654 494 Z" />
+<text x="435.0" y="447" text-anchor="middle" font-size="21">Управление к декоратору вернулось</text>
+<text x="435.0" y="473" text-anchor="middle" font-size="21">доступ разрешён</text>
+<rect x="1600" y="510" width="250" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1725.0" y="552" text-anchor="middle" font-size="24">catalog</text>
+<path d="M995 555 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 555 L1589 550 L1589 560 Z" />
+<text x="1297.5" y="539" text-anchor="middle" font-size="21">catalog(provider)</text>
+<rect x="2080" y="565" width="330" height="98" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2245.0" y="607.0" text-anchor="middle" font-size="24">SQLProvider.get()</text>
+<text x="2245.0" y="636.0" text-anchor="middle" font-size="24">suppliers.sql, workpieces.sql</text>
+<path d="M1850 593 H2080" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2080 593 L2069 588 L2069 598 Z" />
+<text x="1965.0" y="577" text-anchor="middle" font-size="21">Имена файлов</text>
+<path d="M2080 635 H1850" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1850 635 L1861 630 L1861 640 Z" />
+<text x="1965.0" y="619" text-anchor="middle" font-size="21">SQL</text>
+<rect x="2080" y="682" width="330" height="113" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2245.0" y="731.5" text-anchor="middle" font-size="24">select_list × 2</text>
+<text x="2245.0" y="760.5" text-anchor="middle" font-size="24">DBContextManager</text>
+<path d="M1850 715 H2080" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2080 715 L2069 710 L2069 720 Z" />
+<text x="1965.0" y="699" text-anchor="middle" font-size="21">SQL и {}</text>
+<rect x="2690" y="682" width="285" height="113" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2832.5" y="731.5" text-anchor="middle" font-size="24">PostgreSQL</text>
+<text x="2832.5" y="760.5" text-anchor="middle" font-size="24">Справочники</text>
+<path d="M2410 715 H2690" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2690 715 L2679 710 L2679 720 Z" />
+<text x="2550.0" y="699" text-anchor="middle" font-size="21">Два SELECT</text>
+<path d="M2690 767 H2410" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M2410 767 L2421 762 L2421 772 Z" />
+<text x="2550.0" y="751" text-anchor="middle" font-size="21">Поставщики, заготовки</text>
+<path d="M2080 767 H1850" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1850 767 L1861 762 L1861 772 Z" />
+<text x="1965.0" y="751" text-anchor="middle" font-size="21">Списки</text>
+<path d="M1600 793 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 793 L1006 788 L1006 798 Z" />
+<text x="1297.5" y="821" text-anchor="middle" font-size="21">suppliers, workpieces</text>
+<rect x="1600" y="850" width="330" height="565" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1765.0" y="892" text-anchor="middle" font-size="24">save_invoice</text>
+<path d="M995 885 H1600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M1600 885 L1589 880 L1589 890 Z" />
+<text x="1297.5" y="869" text-anchor="middle" font-size="21">provider, draft</text>
+<text x="1765" y="942" text-anchor="middle" font-size="22">invoice_header, line_total</text>
+<text x="1765" y="975" text-anchor="middle" font-size="20">Проверка состава и расчёт суммы</text>
+<rect x="2080" y="1008" width="320" height="407" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2240.0" y="1050" text-anchor="middle" font-size="24">DBContextManager</text>
+<path d="M1930 1040 H2080" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2080 1040 L2069 1035 L2069 1045 Z" />
+<text x="2005.0" y="1024" text-anchor="middle" font-size="21">db_config</text>
+<text x="2240" y="1082" text-anchor="middle" font-size="23">SQLProvider.get()</text>
+<text x="2240" y="1112" text-anchor="middle" font-size="22">cursor.execute()</text>
+<rect x="2700" y="1008" width="275" height="355" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="2837.5" y="1050" text-anchor="middle" font-size="24">PostgreSQL</text>
+<path d="M2400 1065 H2700" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2700 1065 L2689 1060 L2689 1070 Z" />
+<text x="2550.0" y="1023" text-anchor="middle" font-size="21">INSERT invoice</text>
+<text x="2550.0" y="1049" text-anchor="middle" font-size="21">create_invoice.sql</text>
+<path d="M2700 1128 H2400" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M2400 1128 L2411 1123 L2411 1133 Z" />
+<text x="2550.0" y="1112" text-anchor="middle" font-size="21">RETURNING id</text>
+<path d="M2400 1202 H2700" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2700 1202 L2689 1197 L2689 1207 Z" />
+<text x="2550.0" y="1160" text-anchor="middle" font-size="21">INSERT invoice_item</text>
+<text x="2550.0" y="1186" text-anchor="middle" font-size="21">create_item.sql</text>
+<path d="M2400 1272 H2700" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2700 1272 L2689 1267 L2689 1277 Z" />
+<text x="2550.0" y="1230" text-anchor="middle" font-size="21">Обновление stock_balance</text>
+<text x="2550.0" y="1256" text-anchor="middle" font-size="21">update_stock.sql</text>
+<path d="M2400 1341 H2700" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M2700 1341 L2689 1336 L2689 1346 Z" />
+<text x="2550.0" y="1325" text-anchor="middle" font-size="21">COMMIT после всех строк</text>
+<text x="2240" y="1167" text-anchor="middle" font-size="20">Для каждой строки</text>
+<text x="2240" y="1330" text-anchor="middle" font-size="20">Закрытие ресурсов</text>
+<path d="M2080 1395 H1930" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M1930 1395 L1941 1390 L1941 1400 Z" />
+<text x="2005.0" y="1379" text-anchor="middle" font-size="21">invoice_id</text>
+<path d="M1600 1410 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 1410 L1006 1405 L1006 1415 Z" />
+<text x="1297.5" y="1394" text-anchor="middle" font-size="21">Номер накладной после commit</text>
+<text x="830" y="1418" text-anchor="middle" font-size="20">Удалить черновик после успеха</text>
+<rect x="280" y="1493" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="1528.0" text-anchor="middle" font-size="24">invoice_success.html</text>
+<text x="440.0" y="1557.0" text-anchor="middle" font-size="24">invoice_id</text>
+<path d="M830 1445 V1535 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 1535 L611 1530 L611 1540 Z" />
+<path d="M280 1535 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 1535 L121 1530 L121 1540 Z" />
+<text x="120" y="1580" text-anchor="middle" font-size="21">Поставка принята</text>
+<text x="1210" y="1685" text-anchor="middle" font-size="26">Ошибка при приёмке</text>
+<rect x="665" y="1730" width="330" height="115" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="1795.5" text-anchor="middle" font-size="24">invoice_index (POST)</text>
+<rect x="1600" y="1730" width="330" height="115" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="1765.0" y="1780.5" text-anchor="middle" font-size="24">save_invoice</text>
+<text x="1765.0" y="1809.5" text-anchor="middle" font-size="24">ValueError или Error</text>
+<path d="M1600 1788 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M995 1788 L1006 1783 L1006 1793 Z" />
+<text x="1297.5" y="1772" text-anchor="middle" font-size="21">Ошибка 400 или 503</text>
+<text x="2330" y="1755" text-anchor="middle" font-size="22">Ошибка ввода до начала записи</text>
+<text x="2330" y="1790" text-anchor="middle" font-size="22">Ошибка SQL: rollback, close</text>
+<rect x="280" y="1918" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="1953.0" text-anchor="middle" font-size="24">invoice_form.html</text>
+<text x="440.0" y="1982.0" text-anchor="middle" font-size="24">error, draft</text>
+<path d="M830 1845 V1960 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 1960 L611 1955 L611 1965 Z" />
+<path d="M280 1960 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 1960 L121 1955 L121 1965 Z" />
+<text x="120" y="2005" text-anchor="middle" font-size="21">Черновик сохранён</text>
+<text x="1240" y="2095" text-anchor="middle" font-size="26">Нет авторизации или права приёмки</text>
+<rect x="665" y="2120" width="330" height="270" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="830.0" y="2162" text-anchor="middle" font-size="24">invoice_index</text>
+<path d="M110 2198 H665" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M665 2198 L654 2193 L654 2203 Z" />
+<text x="387.5" y="2182" text-anchor="middle" font-size="21">Открыть приёмку</text>
+<path d="M665 2278 H205" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M205 2278 L216 2273 L216 2283 Z" />
+<text x="435.0" y="2236" text-anchor="middle" font-size="21">Передача управления</text>
+<text x="435.0" y="2262" text-anchor="middle" font-size="21">декоратору group_required</text>
+<path d="M205 2364 H665" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
+<path d="M665 2364 L654 2359 L654 2369 Z" />
+<text x="435.0" y="2322" text-anchor="middle" font-size="21">Управление к декоратору вернулось</text>
+<text x="435.0" y="2348" text-anchor="middle" font-size="21">нет сессии / нет права</text>
+<text x="1280" y="2280" text-anchor="middle" font-size="21">catalog и save_invoice не вызываются</text>
+<rect x="280" y="2423" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
+<text x="440.0" y="2473.0" text-anchor="middle" font-size="24">login.html / 403.html</text>
+<path d="M830 2390 V2465 H600" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M600 2465 L611 2460 L611 2470 Z" />
+<path d="M280 2465 H110" fill="none" stroke="#111" stroke-width="2.5" />
+<path d="M110 2465 L121 2460 L121 2470 Z" />
+<text x="120" y="2510" text-anchor="middle" font-size="21">Форма входа</text>
+<text x="120" y="2536" text-anchor="middle" font-size="21">или отказ</text>
+</g>
+</svg>
