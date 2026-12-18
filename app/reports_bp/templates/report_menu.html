@@ -3,8 +3,8 @@
 {% block content %}
 <h1>Работа с отчётами</h1>
 <ul>
-    {% for name, report in reports.items() %}
-    <li><a href="{{ url_for('reports_bp.report_handler', report_name=name) }}">{{ report.title }}</a></li>
+    {% for report_name, report in reports.items() %}
+    <li><a href="{{ url_for('reports_bp.report_handler', report_name=report_name) }}">{{ report.title }}</a></li>
     {% endfor %}
 </ul>
 <a href="{{ url_for('main_menu') }}">Вернуться в главное меню</a>

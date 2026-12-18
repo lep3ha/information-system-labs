@@ -1,6 +1,7 @@
 import unittest
 from unittest.mock import patch
 
+from flask import request, template_rendered
 from psycopg2 import OperationalError
 
 from app.main_menu import app
@@ -31,6 +32,7 @@ class ReportTests(unittest.TestCase):
         for report in ("workpieces", "supplier", "materials"):
             self.assertIn(f"/reports/{report}", menu)
         self.assertEqual(self.client.get("/reports/unknown").status_code, 404)
+        self.assertEqual(self.post("unknown", action="view").status_code, 404)
 
         for group, status in ((None, 302), ("storekeeper", 403), ("unknown", 403)):
             with self.subTest(group=group):
@@ -38,9 +40,28 @@ class ReportTests(unittest.TestCase):
                 self.assertEqual(self.client.get("/reports/").status_code, status)
                 self.assertEqual(self.client.get("/reports/supplier").status_code, status)
                 self.assertEqual(self.post(action="create").status_code, status)
-                self.assertEqual(self.post("supplier", action="view", filter_value="1").status_code, status)
+                self.assertEqual(self.post("supplier", action="view").status_code, status)
         self.login("storekeeper")
         self.assertNotIn("Работа с отчётами", self.client.get("/").get_data(as_text=True))
+
+    @patch("app.reports_bp.model_route.select_list")
+    def test_all_reports_share_handler_and_templates(self, select):
+        selected = []
+        select.return_value = [{"label": "Поставщик", "value": 7}]
+
+        def record(sender, template, context, **extra):
+            selected.append((request.endpoint, template.name))
+
+        endpoint = "reports_bp.report_handler"
+        with template_rendered.connected_to(record, app):
+            for report in ("workpieces", "supplier", "materials"):
+                path = f"/reports/{report}"
+                response = self.client.get(path)
+                self.assertIn(f'action="{path}"', response.get_data(as_text=True))
+                self.assertEqual(selected[-1], (endpoint, "report_form.html"))
+                response = self.post(report, action="view")
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(selected[-1], (endpoint, "report_result.html"))
 
     @patch("app.reports_bp.model_route.create_report")
     def test_creation_outcomes_and_validation(self, create):
@@ -64,26 +85,27 @@ class ReportTests(unittest.TestCase):
         create.assert_not_called()
 
     @patch("app.reports_bp.model_route.select_list")
-    def test_supplier_filter_uses_saved_options(self, select):
-        options = [{"value": 7, "label": "Поставщик <7>"}]
-        select.return_value = options
-        response = self.post("supplier", action="view")
-        self.assertIn("Поставщик &lt;7&gt;", response.get_data(as_text=True))
-        self.assertEqual(select.call_count, 1)
-        self.assertEqual(self.post("supplier", action="view", filter_value="8").status_code, 400)
-        self.assertEqual(select.call_count, 2)
-
-        select.side_effect = [
-            options,
-            [{"workpiece_id": 1, "workpiece_name": "Заготовка", "price": "900.00",
-              "quantity": 10, "total": "9000.00"}],
+    def test_supplier_report_shows_all_saved_suppliers(self, select):
+        select.return_value = [
+            {"supplier_id": 7, "supplier_name": "Поставщик <7>", "delivery_count": 2,
+             "quantity": 10, "total": "9000.00"},
+            {"supplier_id": 8, "supplier_name": "Поставщик 8", "delivery_count": 1,
+             "quantity": 5, "total": "500.00"},
         ]
-        response = self.post("supplier", action="view", filter_value="7")
-        html = response.get_data(as_text=True)
+        form = self.client.get("/reports/supplier").get_data(as_text=True)
+        for value in ('name="year"', 'name="month"', "Просмотреть"):
+            self.assertIn(value, form)
+        self.assertNotIn("<select", form)
+        select.assert_not_called()
+
+        response = self.post("supplier", action="view")
         self.assertEqual(response.status_code, 200)
-        for value in ("Поставщик &lt;7&gt;", "03.2026", "Заготовка", "9000.00"):
+        html = response.get_data(as_text=True)
+        for value in ("Поставщик &lt;7&gt;", "Поставщик 8", "03.2026", "Количество поставок", "Количество заготовок", "9000.00"):
             self.assertIn(value, html)
-        self.assertEqual(select.call_args.args[1], {"year": 2026, "month": 3, "filter_value": 7})
+        self.assertIn("Код поставщика", html)
+        select.assert_called_once()
+        self.assertEqual(select.call_args.args[1], {"year": 2026, "month": 3})
 
     @patch("app.reports_bp.model_route.select_list")
     def test_tables_use_catalog_columns(self, select):

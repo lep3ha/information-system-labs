@@ -12,19 +12,15 @@
     ]
   },
   "supplier": {
-    "title": "Поставки конкретного поставщика за месяц",
+    "title": "Поставки по поставщикам за месяц",
     "create_sql": "create_supplier.sql",
     "view_sql": "view_supplier.sql",
-    "filter": {
-      "label": "Поставщик",
-      "options_sql": "supplier_options.sql"
-    },
     "columns": [
-      ["workpiece_id", "Код заготовки"],
-      ["workpiece_name", "Наименование"],
-      ["price", "Цена за штуку, руб."],
-      ["quantity", "Количество, шт."],
-      ["total", "Стоимость, руб."]
+      ["supplier_id", "Код поставщика"],
+      ["supplier_name", "Поставщик"],
+      ["delivery_count", "Количество поставок"],
+      ["quantity", "Количество заготовок, шт."],
+      ["total", "Общая стоимость, руб."]
     ]
   },
   "materials": {

@@ -16,12 +16,10 @@ CREATE TABLE IF NOT EXISTS monthly_supplier_report (
     report_month INTEGER NOT NULL CHECK (report_month BETWEEN 1 AND 12),
     supplier_id INTEGER NOT NULL,
     supplier_name VARCHAR(100) NOT NULL,
-    workpiece_id INTEGER NOT NULL,
-    workpiece_name VARCHAR(200) NOT NULL,
-    price NUMERIC(12, 2) NOT NULL,
+    delivery_count BIGINT NOT NULL CHECK (delivery_count > 0),
     quantity BIGINT NOT NULL,
     total NUMERIC NOT NULL,
-    PRIMARY KEY (report_year, report_month, supplier_id, workpiece_id, price)
+    PRIMARY KEY (report_year, report_month, supplier_id)
 );
 
 CREATE TABLE IF NOT EXISTS monthly_material_report (
@@ -112,17 +110,16 @@ BEGIN
 
     INSERT INTO monthly_supplier_report (
         report_year, report_month, supplier_id, supplier_name,
-        workpiece_id, workpiece_name, price, quantity, total
+        delivery_count, quantity, total
     )
-    SELECT p_year, p_month, s.id, s.company_name, w.id, w.name, item.price,
+    SELECT p_year, p_month, s.id, s.company_name, COUNT(DISTINCT i.id),
            SUM(item.quantity), SUM(item.price * item.quantity)
     FROM invoice AS i
     JOIN invoice_item AS item ON item.invoice_id = i.id
-    JOIN workpiece AS w ON w.id = item.workpiece_id
     JOIN supplier AS s ON s.id = i.supplier_id
     WHERE i.delivered_at >= (month_start::timestamp AT TIME ZONE 'Europe/Moscow')
       AND i.delivered_at < ((month_start + INTERVAL '1 month') AT TIME ZONE 'Europe/Moscow')
-    GROUP BY s.id, s.company_name, w.id, w.name, item.price;
+    GROUP BY s.id, s.company_name;
 
     IF FOUND THEN
         result := 'created';

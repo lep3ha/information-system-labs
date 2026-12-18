@@ -133,16 +133,12 @@
 <text x="1237" y="452" font-size="18" fill="#202020">supplier_id  INTEGER</text>
 <circle cx="1201" cy="474" r="3" fill="#5a9fa6" />
 <text x="1237" y="479" font-size="18" fill="#202020">supplier_name  VARCHAR(100)</text>
-<text x="1188" y="506" font-size="13" fill="#b72829" font-weight="bold">PK</text>
-<text x="1237" y="506" font-size="18" fill="#202020">workpiece_id  INTEGER</text>
+<circle cx="1201" cy="501" r="3" fill="#5a9fa6" />
+<text x="1237" y="506" font-size="18" fill="#202020">delivery_count  BIGINT</text>
 <circle cx="1201" cy="528" r="3" fill="#5a9fa6" />
-<text x="1237" y="533" font-size="18" fill="#202020">workpiece_name  VARCHAR(200)</text>
-<text x="1188" y="560" font-size="13" fill="#b72829" font-weight="bold">PK</text>
-<text x="1237" y="560" font-size="18" fill="#202020">price  NUMERIC(12, 2)</text>
-<circle cx="1201" cy="582" r="3" fill="#5a9fa6" />
-<text x="1237" y="587" font-size="18" fill="#202020">quantity  BIGINT</text>
-<circle cx="1201" cy="609" r="3" fill="#5a9fa6" />
-<text x="1237" y="614" font-size="18" fill="#202020">total  NUMERIC</text>
+<text x="1237" y="533" font-size="18" fill="#202020">quantity  BIGINT</text>
+<circle cx="1201" cy="555" r="3" fill="#5a9fa6" />
+<text x="1237" y="560" font-size="18" fill="#202020">total  NUMERIC</text>
 <rect x="1180" y="691" width="390" height="205" rx="7" fill="#fcfcfc" stroke="#7d99a7" stroke-width="2" />
 <path d="M1187 691 h376 q7 0 7 7 v27 h-390 v-27 q0 -7 7 -7" fill="#9dc0d4" />
 <rect x="1191" y="700" width="15" height="15" rx="2" fill="#f1f7fa" stroke="#4b7288"/>

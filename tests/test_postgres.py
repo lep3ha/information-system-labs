@@ -211,9 +211,9 @@ class PostgreSQLTests(unittest.TestCase):
             self.assertEqual(cursor.fetchall(), [("Проверка фиксации",)])
 
     def test_report_aggregates_and_month_boundaries(self):
-        def request_report(report, action, **values):
+        def request_report(report, action):
             return self.client.post(f"/reports/{report}", data={
-                "year": "2026", "month": "3", "action": action, **values,
+                "year": "2026", "month": "3", "action": action,
             })
 
         for report in ("workpieces", "supplier", "materials"):
@@ -222,18 +222,16 @@ class PostgreSQLTests(unittest.TestCase):
                 self.assertIn("Отчёт создан", request_report(report, "create").get_data(as_text=True))
                 self.assertIn("уже создан", request_report(report, "create").get_data(as_text=True))
 
-        html = request_report("supplier", "view").get_data(as_text=True)
-        self.assertIn("МеталлСнаб", html)
-        self.assertIn("Невский кузнечный завод", html)
+        response = request_report("supplier", "view")
+        self.assertEqual(response.status_code, 200)
+        html = response.get_data(as_text=True)
+        for supplier in ("МеталлСнаб", "Невский кузнечный завод"):
+            self.assertEqual(html.count(supplier), 1)
+        for value in ("Количество поставок", "41100.00", "13000.00"):
+            self.assertIn(value, html)
         self.assertNotIn("Литейный двор", html)
-        for supplier_id, supplier, other_workpiece in (
-            ("1", "МеталлСнаб", "Поковка вала"),
-            ("2", "Невский кузнечный завод", "Круг стальной"),
-        ):
-            response = request_report("supplier", "view", filter_value=supplier_id)
-            self.assertEqual(response.status_code, 200)
-            self.assertIn(supplier, response.get_data(as_text=True))
-            self.assertNotIn(other_workpiece, response.get_data(as_text=True))
+        self.assertNotIn("Круг стальной", html)
+        self.assertNotIn("<select", html)
 
         with DBContextManager(self.db_config) as cursor:
             cursor.execute("""
@@ -242,11 +240,10 @@ class PostgreSQLTests(unittest.TestCase):
             """)
             self.assertEqual(cursor.fetchone(), (7, 4, 63, Decimal("54100.00")))
             cursor.execute("""
-                SELECT supplier_id, sum(total) FROM monthly_supplier_report
-                WHERE report_year = 2026 AND report_month = 3
-                GROUP BY supplier_id ORDER BY supplier_id
+                SELECT supplier_id, delivery_count, quantity, total FROM monthly_supplier_report
+                WHERE report_year = 2026 AND report_month = 3 ORDER BY supplier_id
             """)
-            self.assertEqual(cursor.fetchall(), [(1, Decimal("41100.00")), (2, Decimal("13000.00"))])
+            self.assertEqual(cursor.fetchall(), [(1, 3, 33, Decimal("41100.00")), (2, 1, 30, Decimal("13000.00"))])
             cursor.execute("""
                 SELECT material, quantity, weight, total FROM monthly_material_report
                 WHERE report_year = 2026 AND report_month = 3
@@ -282,8 +279,8 @@ class PostgreSQLTests(unittest.TestCase):
             second = executor.submit(create_report)
             self.assertCountEqual([first.result(), second.result()], ["created", "exists"])
         with DBContextManager(self.db_config) as cursor:
-            cursor.execute("SELECT count(*) FROM monthly_supplier_report WHERE report_month = 2")
-            self.assertEqual(cursor.fetchone()[0], 2)
+            cursor.execute("SELECT supplier_id, delivery_count, quantity, total FROM monthly_supplier_report WHERE report_month = 2")
+            self.assertEqual(cursor.fetchall(), [(3, 1, 8, Decimal("11100.00"))])
 
     def test_report_rollback_and_retry(self):
         from app.reports_bp.model_route import provider

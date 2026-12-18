@@ -1,4 +1,4 @@
-SELECT workpiece_id, workpiece_name, price, quantity, total
+SELECT supplier_id, supplier_name, delivery_count, quantity, total
 FROM monthly_supplier_report
-WHERE report_year = %s AND report_month = %s AND supplier_id = %s
-ORDER BY workpiece_id, price;
+WHERE report_year = %s AND report_month = %s
+ORDER BY supplier_name, supplier_id;

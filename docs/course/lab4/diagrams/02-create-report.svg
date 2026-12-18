@@ -15,6 +15,7 @@
 <path d="M3010 210 V3410" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
 <rect x="665" y="250" width="330" height="265" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="830.0" y="292" text-anchor="middle" font-size="24">report_menu (GET)</text>
+<text x="830.0" y="319" text-anchor="middle" font-size="21">GET /reports/</text>
 <path d="M110 328 H665" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M665 328 L654 323 L654 333 Z" />
 <text x="387.5" y="312" text-anchor="middle" font-size="21">Открыть отчёты</text>
@@ -35,9 +36,10 @@
 <text x="120" y="635" text-anchor="middle" font-size="21">Меню отчётов</text>
 <rect x="665" y="710" width="330" height="265" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="830.0" y="752" text-anchor="middle" font-size="24">report_handler (GET)</text>
+<text x="830.0" y="779" text-anchor="middle" font-size="21">GET /reports/&lt;report_name&gt;</text>
 <path d="M110 788 H665" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M665 788 L654 783 L654 793 Z" />
-<text x="387.5" y="772" text-anchor="middle" font-size="21">Выбрать отчёт по поставщику</text>
+<text x="387.5" y="772" text-anchor="middle" font-size="21">Выбрать «Поставки по поставщикам»</text>
 <path d="M665 868 H205" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M205 868 L216 863 L216 873 Z" />
 <text x="435.0" y="826" text-anchor="middle" font-size="21">Передача управления</text>
@@ -55,6 +57,7 @@
 <text x="120" y="1095" text-anchor="middle" font-size="21">Год и месяц</text>
 <rect x="665" y="1170" width="330" height="890" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="830.0" y="1212" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<text x="830.0" y="1239" text-anchor="middle" font-size="21">POST /reports/&lt;report_name&gt;</text>
 <path d="M110 1248 H665" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M665 1248 L654 1243 L654 1253 Z" />
 <text x="387.5" y="1232" text-anchor="middle" font-size="21">Год, месяц, «Создать»</text>

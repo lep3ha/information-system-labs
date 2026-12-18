@@ -16,6 +16,7 @@
 <text x="1250" y="245" text-anchor="middle" font-size="27">Отчёт существует, нет поставок или месяц не завершён</text>
 <rect x="665" y="283" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="830.0" y="325" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<text x="830.0" y="352" text-anchor="middle" font-size="21">POST /reports/&lt;report_name&gt;</text>
 <path d="M110 361 H665" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M665 361 L654 356 L654 366 Z" />
 <text x="387.5" y="345" text-anchor="middle" font-size="21">Год, месяц, «Создать»</text>
@@ -47,9 +48,10 @@
 <text x="1250" y="780" text-anchor="middle" font-size="27">Просмотр отчёта. Период неверен</text>
 <rect x="665" y="818" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="830.0" y="860" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<text x="830.0" y="887" text-anchor="middle" font-size="21">POST /reports/&lt;report_name&gt;</text>
 <path d="M110 896 H665" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M665 896 L654 891 L654 901 Z" />
-<text x="387.5" y="880" text-anchor="middle" font-size="21">Год, месяц, «Просмотреть»</text>
+<text x="387.5" y="880" text-anchor="middle" font-size="21">Отправить период</text>
 <rect x="1600" y="902" width="330" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="1765.0" y="995.0" text-anchor="middle" font-size="24">model_route → report_period</text>
 <path d="M995 928 H1600" fill="none" stroke="#111" stroke-width="2.5" />
@@ -66,12 +68,13 @@
 <path d="M280 1205 H110" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M110 1205 L121 1200 L121 1210 Z" />
 <text x="120" y="1250" text-anchor="middle" font-size="21">Сообщение</text>
-<text x="1250" y="1315" text-anchor="middle" font-size="27">Отчёт поставщика отсутствует или выбран недоступный поставщик</text>
+<text x="1250" y="1315" text-anchor="middle" font-size="27">Отчёт за указанный месяц ещё не создан</text>
 <rect x="665" y="1353" width="330" height="300" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="830.0" y="1395" text-anchor="middle" font-size="24">report_handler (POST)</text>
+<text x="830.0" y="1422" text-anchor="middle" font-size="21">POST /reports/&lt;report_name&gt;</text>
 <path d="M110 1431 H665" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M665 1431 L654 1426 L654 1436 Z" />
-<text x="387.5" y="1415" text-anchor="middle" font-size="21">Период и выбранный поставщик</text>
+<text x="387.5" y="1415" text-anchor="middle" font-size="21">Год, месяц, «Просмотреть»</text>
 <rect x="1600" y="1437" width="330" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="1765.0" y="1530.0" text-anchor="middle" font-size="24">model_route → view_report</text>
 <path d="M995 1463 H1600" fill="none" stroke="#111" stroke-width="2.5" />
@@ -79,20 +82,20 @@
 <text x="1297.5" y="1447" text-anchor="middle" font-size="21">Параметры просмотра</text>
 <rect x="2650" y="1437" width="325" height="170" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="2812.5" y="1515.0" text-anchor="middle" font-size="24">PostgreSQL</text>
-<text x="2812.5" y="1544.0" text-anchor="middle" font-size="24">monthly_supplier_report</text>
+<text x="2812.5" y="1544.0" text-anchor="middle" font-size="24">Таблица отчёта</text>
 <path d="M1930 1491 H2650" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M2650 1491 L2639 1486 L2639 1496 Z" />
-<text x="2290.0" y="1449" text-anchor="middle" font-size="21">SELECT поставщиков за период</text>
-<text x="2290.0" y="1475" text-anchor="middle" font-size="21">supplier_options.sql → select_list</text>
+<text x="2290.0" y="1449" text-anchor="middle" font-size="21">SELECT строк отчёта за период</text>
+<text x="2290.0" y="1475" text-anchor="middle" font-size="21">view_sql → select_list</text>
 <path d="M2650 1573 H1930" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
 <path d="M1930 1573 L1941 1568 L1941 1578 Z" />
-<text x="2290.0" y="1557" text-anchor="middle" font-size="21">Список поставщиков или пустой результат</text>
+<text x="2290.0" y="1557" text-anchor="middle" font-size="21">Пустой результат</text>
 <path d="M1600 1590 H995" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="9 8" />
 <path d="M995 1590 L1006 1585 L1006 1595 Z" />
-<text x="1297.5" y="1618" text-anchor="middle" font-size="21">missing или filter / 400</text>
+<text x="1297.5" y="1618" text-anchor="middle" font-size="21">ResultInfo: missing</text>
 <rect x="280" y="1698" width="320" height="84" rx="18" fill="white" stroke="#111" stroke-width="2.5" />
 <text x="440.0" y="1733.0" text-anchor="middle" font-size="24">report_form.html</text>
-<text x="440.0" y="1762.0" text-anchor="middle" font-size="24">report_filter.html</text>
+<text x="440.0" y="1762.0" text-anchor="middle" font-size="24">values, message</text>
 <path d="M830 1653 V1740 H600" fill="none" stroke="#111" stroke-width="2.5" />
 <path d="M600 1740 L611 1735 L611 1745 Z" />
 <path d="M280 1740 H110" fill="none" stroke="#111" stroke-width="2.5" />

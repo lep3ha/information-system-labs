@@ -36,14 +36,10 @@ def report_handler(report_name):
         return render_template("report_form.html", **form, error="Выберите действие."), 400
 
     result = model_route(report_name, report, action, values)
-    if result.status in ("filter", "view"):
+    if result.status == "view":
         period = f"{result.period.month:02d}.{result.period.year:04d}"
-        if result.status == "filter":
-            return render_template(
-                "report_filter.html", **form, period=period, options=result.options, error=result.error,
-            ), result.status_code
         return render_template(
-            "report_result.html", **form, period=period, rows=result.rows, selection=result.selection,
+            "report_result.html", **form, period=period, rows=result.rows,
         )
     return render_template(
         "report_form.html", **form, message=FORM_MESSAGES.get(result.status, ""), error=result.error,

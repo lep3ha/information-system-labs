@@ -112,26 +112,20 @@
 <rect x="34" y="761" width="1512" height="33" fill="white" stroke="#525252" />
 <text x="41" y="784" font-size="20" fill="#202020">report_year</text>
 <text x="41" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
-<path d="M202 761 V794" stroke="#777" />
-<text x="209" y="784" font-size="20" fill="#202020">report_month</text>
-<text x="209" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
-<path d="M370 761 V794" stroke="#777" />
-<text x="377" y="784" font-size="20" fill="#202020">supplier_id</text>
-<text x="377" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
-<path d="M538 761 V794" stroke="#777" />
-<text x="545" y="784" font-size="20" fill="#202020">supplier_name</text>
-<path d="M706 761 V794" stroke="#777" />
-<text x="713" y="784" font-size="20" fill="#202020">workpiece_id</text>
-<text x="713" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
-<path d="M874 761 V794" stroke="#777" />
-<text x="881" y="784" font-size="20" fill="#202020">workpiece_name</text>
-<path d="M1042 761 V794" stroke="#777" />
-<text x="1049" y="784" font-size="20" fill="#202020">price</text>
-<text x="1049" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
-<path d="M1210 761 V794" stroke="#777" />
-<text x="1217" y="784" font-size="20" fill="#202020">quantity</text>
-<path d="M1378 761 V794" stroke="#777" />
-<text x="1385" y="784" font-size="20" fill="#202020">total</text>
+<path d="M250 761 V794" stroke="#777" />
+<text x="257" y="784" font-size="20" fill="#202020">report_month</text>
+<text x="257" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M466 761 V794" stroke="#777" />
+<text x="473" y="784" font-size="20" fill="#202020">supplier_id</text>
+<text x="473" y="819" font-size="18" fill="#b72829" font-weight="bold">PK</text>
+<path d="M682 761 V794" stroke="#777" />
+<text x="689" y="784" font-size="20" fill="#202020">supplier_name</text>
+<path d="M898 761 V794" stroke="#777" />
+<text x="905" y="784" font-size="20" fill="#202020">delivery_count</text>
+<path d="M1114 761 V794" stroke="#777" />
+<text x="1121" y="784" font-size="20" fill="#202020">quantity</text>
+<path d="M1330 761 V794" stroke="#777" />
+<text x="1337" y="784" font-size="20" fill="#202020">total</text>
 <path d="M34 824 H1546" stroke="#e0e0e0" />
 <text x="36" y="842" font-size="23" fill="#202020" font-weight="bold">monthly_material_report</text>
 <rect x="34" y="851" width="1008" height="33" fill="white" stroke="#525252" />
